@@ -1,4 +1,4 @@
-# Custos
+# custos
 
 Custos is a free anti-cheat scanner for Windows. It checks a PC for traces of
 cheats and reports what it found, so server staff can review a player.
