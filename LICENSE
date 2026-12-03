@@ -1,0 +1,62 @@
+Custos License — All Rights Reserved
+
+Copyright (c) 2026 dybeky (Paulus Platov). All rights reserved.
+
+Custos ("the Software") — its source code, compiled builds, signatures,
+artwork, name and logo — is the property of dybeky (Paulus Platov)
+("the Author"). The Software is free to use under the terms below. It is
+NOT open source, and its source code is confidential.
+
+1. What you MAY do
+
+   a. Download an official build from the Author's releases page,
+      https://github.com/dybeky/custos/releases, and run it to check
+      computers you are allowed to check, free of charge.
+
+2. What you MAY NOT do, without the Author's prior written permission
+
+   a. Modify, adapt, translate, patch or create derivative works of the
+      Software or any part of it.
+   b. Decompile, disassemble, reverse engineer or otherwise try to obtain
+      the source code, algorithms or detection data of the Software, except
+      to the extent this restriction is forbidden by applicable law.
+   c. Distribute, publish, sell, rent, sublicense or otherwise make available
+      the Software, a modified version, or any build of it — including
+      mirroring or re-uploading official builds.
+   d. Remove, hide or alter any copyright, authorship ("Made by dybeky")
+      or license notice in the running program.
+   e. Present the Software, or any part of it, as your own work, or use the
+      name "Custos" or its logo for another product.
+   f. Use the Software's signatures or detection logic in another program,
+      including another anti-cheat, scanner or cheat.
+   g. Circumvent the Software's integrity checks, update verification or
+      signature verification, or send the site forged results.
+
+3. Contributions
+
+   By submitting an issue or other contribution, you grant the Author a
+   perpetual, worldwide, royalty-free right to use, change and distribute it
+   as part of the Software under any license.
+
+4. Termination
+
+   Any breach of this license ends your permissions under it immediately.
+   On termination you must delete every copy of the Software you hold that
+   was not obtained from the official releases page.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+6. Earlier versions
+
+   Versions released before this license (up to and including 3.0.0) were
+   published under the MIT License, and those exact copies remain under it.
+   Every later version is covered only by this license.
+
+For permission requests: dybekych@gmail.com
