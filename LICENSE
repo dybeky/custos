@@ -1,17 +1,20 @@
-Custos License — All Rights Reserved
+Custos License — Free to Use, All Rights Reserved
 
 Copyright (c) 2026 dybeky (Paulus Platov). All rights reserved.
 
 Custos ("the Software") — its source code, compiled builds, signatures,
 artwork, name and logo — is the property of dybeky (Paulus Platov)
-("the Author"). The Software is free to use under the terms below. It is
-NOT open source, and its source code is confidential.
+("the Author"). The Software is FREE to use under the terms below, now and
+for all future versions. It is NOT open source, and its source code is
+confidential and is not published.
 
 1. What you MAY do
 
    a. Download an official build from the Author's releases page,
-      https://github.com/dybeky/custos/releases, and run it to check
-      computers you are allowed to check, free of charge.
+      https://github.com/dybeky/custos/releases (or from the Author's site),
+      and run it to check computers you are allowed to check, free of
+      charge, for any lawful purpose.
+   b. Let the built-in updater replace your copy with a newer official build.
 
 2. What you MAY NOT do, without the Author's prior written permission
 
@@ -30,7 +33,8 @@ NOT open source, and its source code is confidential.
    f. Use the Software's signatures or detection logic in another program,
       including another anti-cheat, scanner or cheat.
    g. Circumvent the Software's integrity checks, update verification or
-      signature verification, or send the site forged results.
+      signature verification, or send the Author's site forged scan results
+      or a forged identity of the Software.
 
 3. Contributions
 
@@ -53,10 +57,19 @@ NOT open source, and its source code is confidential.
    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
    FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
 
-6. Earlier versions
+6. Earlier versions — rights already granted are kept
 
-   Versions released before this license (up to and including 3.0.0) were
-   published under the MIT License, and those exact copies remain under it.
-   Every later version is covered only by this license.
+   This license does not take back anything that was granted before it.
+
+   a. Versions up to and including 3.0.0 were published under the MIT
+      License. Every copy of those versions (source and builds) that was
+      obtained under it remains under the MIT License, permanently.
+   b. Versions 3.1.0 to 3.2.2 were published under the earlier "Custos
+      License — All Rights Reserved" dated 2026-10-09, which allowed anyone
+      to read the published source code of those versions and to run their
+      official builds. Anyone who obtained those copies under it keeps
+      exactly those rights for those copies.
+   c. Every version released after 3.2.2 is covered only by this license.
+      Its source code is not published, so no right to read it is granted.
 
 For permission requests: dybekych@gmail.com
